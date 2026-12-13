@@ -14,6 +14,8 @@ What it renames, inside the `lib` folder:
 It lists every change first and only edits the files after you answer `y`.\
 It needs Python 3 only, with no extra packages.
 
+Prefer Dart? The same tool is also available as a Dart version: [camelizer_dart](https://github.com/Makintoshz/camelizer_dart).
+
 > [!WARNING]
 > **Disclaimer:** Camelizer Python is provided **"as is", without any warranty** of any kind.\
 > The authors and contributors are **not liable** for any damage, loss of data, or any other harm or loss arising from using or being unable to use this software.\
