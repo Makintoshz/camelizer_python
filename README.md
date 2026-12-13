@@ -1,6 +1,8 @@
 # Camelizer Python
 
-العربية: [README.ar.md](README.ar.md)
+العربية: [README.ar.md](README.ar.md).
+
+Also available in Dart: [camelizer_dart](https://github.com/Makintoshz/camelizer_dart).
 
 A small Python script that fixes badly named code in Flutter & Dart projects.\
 Some projects use `SCREAMING_SNAKE_CASE` for constants, variables and enum values (`MAX_RETRY_COUNT`, `GUEST_USER`).\
@@ -13,8 +15,6 @@ What it renames, inside the `lib` folder:
 
 It lists every change first and only edits the files after you answer `y`.\
 It needs Python 3 only, with no extra packages.
-
-Prefer Dart? The same tool is also available as a Dart version: [camelizer_dart](https://github.com/Makintoshz/camelizer_dart).
 
 > [!WARNING]
 > **Disclaimer:** Camelizer Python is provided **"as is", without any warranty** of any kind.\

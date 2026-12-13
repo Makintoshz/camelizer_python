@@ -1,6 +1,8 @@
 # محوّل الأسماء (Camelizer Python)
 
-English: [README.md](README.md)
+English: [README.md](README.md).
+
+فيه نسخة Dart من السكربت: [camelizer_dart](https://github.com/Makintoshz/camelizer_dart).
 
 سكربت بايثون صغير يصلّح الأسماء المكتوبة بطريقة غلط في مشاريع Flutter & Dart.\
 بعض المشاريع تكتب الثوابت والمتغيرات وقيم الـ enum بأسلوب `SCREAMING_SNAKE_CASE` (مثل `MAX_RETRY_COUNT` و `GUEST_USER`).\
@@ -13,8 +15,6 @@ English: [README.md](README.md)
 
 يعرض لك كل التغييرات أول، وما يعدّل الملفات إلا إذا جاوبت `y`.\
 يحتاج Python 3 بس، بدون أي مكتبات إضافية.
-
-تفضّل Dart؟ فيه نسخة Dart من نفس الأداة: [camelizer_dart](https://github.com/Makintoshz/camelizer_dart).
 
 > [!WARNING]
 > **إخلاء مسؤولية:** محوّل الأسماء مقدّم **"كما هو" وبدون أي ضمان**.\
